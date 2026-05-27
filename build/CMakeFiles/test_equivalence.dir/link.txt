@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\test_equivalence.dir/objects.a
+C:\Users\GUSTAV~1\AppData\Local\MICROS~1\WinGet\Packages\BRECHT~1.SOU\mingw64\bin\ar.exe qc CMakeFiles\test_equivalence.dir/objects.a @CMakeFiles\test_equivalence.dir\objects1.rsp
+C:\Users\GUSTAV~1\AppData\Local\MICROS~1\WinGet\Packages\BRECHT~1.SOU\mingw64\bin\C__~1.EXE -Wl,--whole-archive CMakeFiles\test_equivalence.dir/objects.a -Wl,--no-whole-archive -o test_equivalence.exe -Wl,--out-implib,libtest_equivalence.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\test_equivalence.dir\linkLibs.rsp

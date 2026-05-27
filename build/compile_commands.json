@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build",
+  "command": "C:\\Users\\GUSTAV~1\\AppData\\Local\\MICROS~1\\WinGet\\Packages\\BRECHT~1.SOU\\mingw64\\bin\\C__~1.EXE -DGOL_PARALLEL_BUILD @CMakeFiles/gol_core.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\gol_core.dir\\src\\grid.cpp.obj -c \"C:\\Users\\Gustavo Dropa\\Documents\\Codes\\Projects\\game_of_life\\src\\grid.cpp\"",
+  "file": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/src/grid.cpp",
+  "output": "CMakeFiles/gol_core.dir/src/grid.cpp.obj"
+},
+{
+  "directory": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build",
+  "command": "C:\\Users\\GUSTAV~1\\AppData\\Local\\MICROS~1\\WinGet\\Packages\\BRECHT~1.SOU\\mingw64\\bin\\C__~1.EXE -DGOL_PARALLEL_BUILD @CMakeFiles/game_of_life.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\game_of_life.dir\\src\\main.cpp.obj -c \"C:\\Users\\Gustavo Dropa\\Documents\\Codes\\Projects\\game_of_life\\src\\main.cpp\"",
+  "file": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/src/main.cpp",
+  "output": "CMakeFiles/game_of_life.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build",
+  "command": "C:\\Users\\GUSTAV~1\\AppData\\Local\\MICROS~1\\WinGet\\Packages\\BRECHT~1.SOU\\mingw64\\bin\\C__~1.EXE -DGOL_PARALLEL_BUILD @CMakeFiles/game_of_life.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\game_of_life.dir\\src\\renderer.cpp.obj -c \"C:\\Users\\Gustavo Dropa\\Documents\\Codes\\Projects\\game_of_life\\src\\renderer.cpp\"",
+  "file": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/src/renderer.cpp",
+  "output": "CMakeFiles/game_of_life.dir/src/renderer.cpp.obj"
+},
+{
+  "directory": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build",
+  "command": "C:\\Users\\GUSTAV~1\\AppData\\Local\\MICROS~1\\WinGet\\Packages\\BRECHT~1.SOU\\mingw64\\bin\\C__~1.EXE -DGOL_PARALLEL_BUILD @CMakeFiles/test_equivalence.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\test_equivalence.dir\\tests\\test_equivalence.cpp.obj -c \"C:\\Users\\Gustavo Dropa\\Documents\\Codes\\Projects\\game_of_life\\tests\\test_equivalence.cpp\"",
+  "file": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/tests/test_equivalence.cpp",
+  "output": "CMakeFiles/test_equivalence.dir/tests/test_equivalence.cpp.obj"
+},
+{
+  "directory": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build",
+  "command": "C:\\Users\\GUSTAV~1\\AppData\\Local\\MICROS~1\\WinGet\\Packages\\BRECHT~1.SOU\\mingw64\\bin\\C__~1.EXE -DGOL_PARALLEL_BUILD @CMakeFiles/bench.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\bench.dir\\tools\\bench.cpp.obj -c \"C:\\Users\\Gustavo Dropa\\Documents\\Codes\\Projects\\game_of_life\\tools\\bench.cpp\"",
+  "file": "C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/tools/bench.cpp",
+  "output": "CMakeFiles/bench.dir/tools/bench.cpp.obj"
+}
+]

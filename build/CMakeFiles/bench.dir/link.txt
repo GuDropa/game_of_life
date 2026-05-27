@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\bench.dir/objects.a
+C:\Users\GUSTAV~1\AppData\Local\MICROS~1\WinGet\Packages\BRECHT~1.SOU\mingw64\bin\ar.exe qc CMakeFiles\bench.dir/objects.a @CMakeFiles\bench.dir\objects1.rsp
+C:\Users\GUSTAV~1\AppData\Local\MICROS~1\WinGet\Packages\BRECHT~1.SOU\mingw64\bin\C__~1.EXE -Wl,--whole-archive CMakeFiles\bench.dir/objects.a -Wl,--no-whole-archive -o bench.exe -Wl,--out-implib,libbench.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\bench.dir\linkLibs.rsp

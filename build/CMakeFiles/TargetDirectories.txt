@@ -1,0 +1,7 @@
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/gol_core.dir
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/game_of_life.dir
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/test_equivalence.dir
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/bench.dir
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/test.dir
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/edit_cache.dir
+C:/Users/Gustavo Dropa/Documents/Codes/Projects/game_of_life/build/CMakeFiles/rebuild_cache.dir
